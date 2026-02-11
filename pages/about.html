@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .contact-form {
+      background-color: #fff;
+      padding: 30px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .contact-form h2 {
+      margin-bottom: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 90%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contact-form button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #000;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: #333;
+    }
+
+    .contact-form a {
+      display: block;
+      margin-top: 15px;
+      color: #007BFF;
+      text-decoration: none;
+    }
+
+    .contact-form a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contact-form">
+    <h2>Contact Us</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Email Address" required><br>
+      <input type="text" placeholder="Subject" required><br>
+      <textarea rows="4" placeholder="Message" required></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <a href="../index.html">← Go Back to Shop</a>
+  </div>
+
+</body>
+</html>
